@@ -5,11 +5,16 @@ export default function MaintenanceNotice() {
     <>
       <div
         aria-hidden="true"
-        className="pointer-events-none fixed inset-0 z-40 grid place-items-center overflow-hidden"
+        className="pointer-events-none fixed inset-0 z-40 grid grid-cols-2 grid-rows-6 place-items-center overflow-hidden sm:grid-cols-3 sm:grid-rows-4 lg:grid-cols-4 lg:grid-rows-3"
       >
-        <span className="-rotate-12 whitespace-nowrap text-5xl font-bold tracking-[0.18em] text-slate-900/[0.06] sm:text-7xl lg:text-8xl">
-          COMING SOON
-        </span>
+        {Array.from({ length: 12 }, (_, index) => (
+          <span
+            key={index}
+            className="-rotate-12 whitespace-nowrap text-xl font-bold tracking-[0.14em] text-slate-900/[0.06] sm:text-3xl lg:text-4xl"
+          >
+            COMING SOON
+          </span>
+        ))}
       </div>
       <div
         role="status"
