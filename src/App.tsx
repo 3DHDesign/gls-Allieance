@@ -1,6 +1,7 @@
 import "./App.css";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
+import MaintenanceNotice from "./components/MaintenanceNotice";
 import Home from "./pages/Home";
 import FindForwarder from "./pages/FindForwarder";
 import { Routes, Route } from "react-router-dom";
@@ -90,6 +91,7 @@ export default function App() {
         <Route path="*" element={<Home />} />
       </Routes>
       <Footer />
+      <MaintenanceNotice />
     </>
   );
 }
